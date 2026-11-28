@@ -67,7 +67,13 @@ async function ensureAuth() {
 
 function refreshPublicPages() {
   revalidatePath("/");
+  revalidatePath("/limbus");
   revalidatePath("/about");
+  // Draft pages re-render lazily on their next visit. Public + draft
+  // pages use long ISR windows (1h / 24h) to keep the Neon compute
+  // asleep when nobody is around, so admin edits must invalidate here
+  // rather than rely on time-based revalidation.
+  revalidatePath("/drafts", "layout");
 }
 
 function nullIfEmpty(value: FormDataEntryValue | null): string | null {

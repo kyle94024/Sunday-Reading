@@ -11,7 +11,7 @@ const fell = IM_Fell_English({
   variable: "--font-fell",
 });
 
-export const revalidate = 60;
+export const revalidate = 86400; // daily — drafts are reference pages; admin edits revalidate on demand
 export const metadata = { title: "Draft IV · Ex Libris" };
 
 export default async function ManorPage() {

@@ -8,7 +8,7 @@ import "../fam-news/newsfam.css";
 const archivo = Archivo_Black({ weight: "400", subsets: ["latin"], variable: "--font-archivo" });
 const grotesk = Space_Grotesk({ subsets: ["latin"], variable: "--font-grotesk" });
 
-export const revalidate = 60;
+export const revalidate = 86400; // daily — drafts are reference pages; admin edits revalidate on demand
 export const metadata = { title: "Draft · Reader's Digestif" };
 
 export default async function DigestPage() {

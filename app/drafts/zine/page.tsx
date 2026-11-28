@@ -14,7 +14,7 @@ const grotesk = Space_Grotesk({
   variable: "--font-grotesk",
 });
 
-export const revalidate = 60;
+export const revalidate = 86400; // daily — drafts are reference pages; admin edits revalidate on demand
 export const metadata = { title: "Draft III · The Zine" };
 
 export default async function ZinePage() {

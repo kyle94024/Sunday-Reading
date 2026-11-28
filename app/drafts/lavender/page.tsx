@@ -9,7 +9,7 @@ const archivo = Archivo_Black({ weight: "400", subsets: ["latin"], variable: "--
 const grotesk = Space_Grotesk({ subsets: ["latin"], variable: "--font-grotesk" });
 const hand = Caveat({ subsets: ["latin"], variable: "--font-hand" });
 
-export const revalidate = 60;
+export const revalidate = 86400; // daily — drafts are reference pages; admin edits revalidate on demand
 export const metadata = { title: "Draft · Pressed Lavender" };
 
 export default async function LavenderPage() {

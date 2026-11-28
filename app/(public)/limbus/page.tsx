@@ -8,7 +8,7 @@ const archivo = Archivo_Black({ weight: "400", subsets: ["latin"], variable: "--
 const grotesk = Space_Grotesk({ subsets: ["latin"], variable: "--font-grotesk" });
 const hand = Caveat({ subsets: ["latin"], variable: "--font-hand" });
 
-export const revalidate = 60;
+export const revalidate = 3600; // hourly is plenty — admin edits revalidate on demand (see admin/actions.ts)
 export const metadata = {
   title: "Limbus Company · Sunday's Shelf",
   description:
